@@ -1,0 +1,32 @@
+# SwiftPM, Xcode and generated releases
+/.build/
+/build/
+/dist/
+/DerivedData/
+/.swiftpm/
+/.build-*/
+xcuserdata/
+*.xcuserstate
+
+# Local profiles, backups and credentials
+.codex/
+.agents/
+.aws/
+backup/
+backups/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+undo.json
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.keychain-db
+
+# Finder metadata
+.DS_Store
