@@ -1,4 +1,4 @@
-本项目全部由 ChatGPT 6.2 Sol + Codex 编写。
+本项目完全由 GPT-6.2 Sol + Codex 开发。
 
 # ChatGPT macOS 侧栏修复
 
